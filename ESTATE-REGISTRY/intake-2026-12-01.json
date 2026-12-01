@@ -87,6 +87,14 @@
         "verification_state": "NOT_VERIFIED",
         "admission_state": "PENDING_APPLICABILITY_AND_INDEPENDENT_VERIFICATION",
         "pr": "https://github.com/Hybrismannen/Texts-n-Lyrics/pull/2"
+      },
+      "final_observation": {
+        "local_anchor_observation": "ANCHOR_DECLARED",
+        "default_branch_readback": "CONFIRMED",
+        "anchor_blob": "15b18111cf4e22fd2ab40e352730d11f5e05d51f",
+        "merge_commit": "a90847a448c93b605225914a9240ae180a099d30",
+        "verification_state": "NOT_VERIFIED",
+        "admission_state": "PENDING_INDEPENDENT_VERIFICATION_AND_APPLICABILITY_ACCEPTANCE"
       }
     },
     {
@@ -105,6 +113,14 @@
         "verification_state": "NOT_VERIFIED",
         "admission_state": "PENDING_APPLICABILITY_AND_INDEPENDENT_VERIFICATION",
         "pr": "https://github.com/Motherpher/Beredskap/pull/14"
+      },
+      "final_observation": {
+        "local_anchor_observation": "ANCHOR_DECLARED",
+        "default_branch_readback": "CONFIRMED",
+        "anchor_blob": "2812d708289ee6a70a89e9c3320753f943e507f1",
+        "merge_commit": "919b1bd15692eddbb919b6c874ac44c07362f2fa",
+        "verification_state": "NOT_VERIFIED",
+        "admission_state": "PENDING_INDEPENDENT_VERIFICATION_AND_APPLICABILITY_ACCEPTANCE"
       }
     }
   ],
