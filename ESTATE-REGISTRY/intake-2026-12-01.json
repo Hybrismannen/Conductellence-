@@ -17,7 +17,18 @@
       "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
       "verification_state": "NOT_VERIFIED",
       "runtime_state": "NOT_VERIFIED",
-      "notes": "PR #74; editorial and publication surface"
+      "notes": "PR #74; editorial and publication surface",
+      "structural_conformance": {
+        "schema_blob": "e5c9073119c6b5ee0b99ba45a6fee61044a0caca",
+        "policy_blob": "55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0",
+        "result": "PASS",
+        "scope": "SCHEMA_IDENTITY_RELEASE_PIN_ONLY"
+      },
+      "ci_followup": {
+        "workflow": ".github/workflows/cdx-anchor-audit.yml",
+        "observation": "EXISTS_EXECUTION_NOT_REVERIFIED",
+        "admission_state": "NOT_VERIFIED"
+      }
     },
     {
       "repository": "Motherpher/Ideburen",
@@ -28,7 +39,18 @@
       "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
       "verification_state": "NOT_VERIFIED",
       "runtime_state": "NOT_VERIFIED",
-      "notes": "PR #74; evidence infrastructure and Drive boundary"
+      "notes": "PR #74; evidence infrastructure and Drive boundary",
+      "structural_conformance": {
+        "schema_blob": "e5c9073119c6b5ee0b99ba45a6fee61044a0caca",
+        "policy_blob": "55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0",
+        "result": "PASS",
+        "scope": "SCHEMA_IDENTITY_RELEASE_PIN_ONLY"
+      },
+      "ci_followup": {
+        "workflow": ".github/workflows/cdx-anchor-audit.yml",
+        "observation": "EXISTS_EXECUTION_NOT_REVERIFIED",
+        "admission_state": "NOT_VERIFIED"
+      }
     },
     {
       "repository": "Hybrismannen/Gama",
@@ -39,7 +61,21 @@
       "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
       "verification_state": "NOT_VERIFIED",
       "runtime_state": "NOT_VERIFIED",
-      "notes": "Issue #80; simulation runtime; CI declaration absent"
+      "notes": "Issue #80; simulation runtime; CI declaration absent",
+      "structural_conformance": {
+        "schema_blob": "e5c9073119c6b5ee0b99ba45a6fee61044a0caca",
+        "policy_blob": "55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0",
+        "result": "PASS",
+        "scope": "SCHEMA_IDENTITY_RELEASE_PIN_ONLY"
+      },
+      "ci_followup": {
+        "anchor_blob": "c2e4c74faddba5595b51e0405b6fd2a764af3760",
+        "merge_commit": "6682451629d0e3ea517aa4a7bed45393fd39c002",
+        "run_id": 46563031360,
+        "conclusion": "success",
+        "default_branch_readback": "CONFIRMED",
+        "admission_state": "NOT_VERIFIED"
+      }
     },
     {
       "repository": "Hybrismannen/Barnskoj",
@@ -50,7 +86,18 @@
       "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
       "verification_state": "NOT_VERIFIED",
       "runtime_state": "NOT_VERIFIED",
-      "notes": "Static dataset current role; reassess on publication/automation"
+      "notes": "Static dataset current role; reassess on publication/automation",
+      "structural_conformance": {
+        "schema_blob": "e5c9073119c6b5ee0b99ba45a6fee61044a0caca",
+        "policy_blob": "55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0",
+        "result": "PASS",
+        "scope": "SCHEMA_IDENTITY_RELEASE_PIN_ONLY"
+      },
+      "ci_followup": {
+        "workflow": ".github/workflows/cdx-anchor-audit.yml",
+        "observation": "EXISTS_EXECUTION_NOT_REVERIFIED",
+        "admission_state": "NOT_VERIFIED"
+      }
     },
     {
       "repository": "Hybrismannen/formflode-com",
@@ -69,6 +116,19 @@
         "default_branch_readback": "CONFIRMED",
         "admission_state": "PENDING_INDEPENDENT_VERIFICATION",
         "pr": "https://github.com/Hybrismannen/formflode-com/pull/38"
+      },
+      "structural_conformance": {
+        "schema_blob": "e5c9073119c6b5ee0b99ba45a6fee61044a0caca",
+        "policy_blob": "55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0",
+        "result": "PASS",
+        "scope": "SCHEMA_IDENTITY_RELEASE_PIN_ONLY"
+      },
+      "ci_followup": {
+        "pr": 39,
+        "run_id": 46563026158,
+        "conclusion": "success",
+        "merge": "PENDING_OTHER_WEBSITE_QA",
+        "admission_state": "NOT_VERIFIED"
       }
     },
     {
@@ -95,6 +155,20 @@
         "merge_commit": "a90847a448c93b605225914a9240ae180a099d30",
         "verification_state": "NOT_VERIFIED",
         "admission_state": "PENDING_INDEPENDENT_VERIFICATION_AND_APPLICABILITY_ACCEPTANCE"
+      },
+      "structural_conformance": {
+        "schema_blob": "e5c9073119c6b5ee0b99ba45a6fee61044a0caca",
+        "policy_blob": "55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0",
+        "result": "PASS",
+        "scope": "SCHEMA_IDENTITY_RELEASE_PIN_ONLY"
+      },
+      "ci_followup": {
+        "anchor_blob": "408848230f507a7def6863fb1c38e0d8d713cdd9",
+        "merge_commit": "786f6a59566db4aa2f9358f45e5d10d612bec321",
+        "run_id": 46563084507,
+        "conclusion": "success",
+        "default_branch_readback": "CONFIRMED",
+        "admission_state": "NOT_VERIFIED"
       }
     },
     {
@@ -121,6 +195,20 @@
         "merge_commit": "919b1bd15692eddbb919b6c874ac44c07362f2fa",
         "verification_state": "NOT_VERIFIED",
         "admission_state": "PENDING_INDEPENDENT_VERIFICATION_AND_APPLICABILITY_ACCEPTANCE"
+      },
+      "structural_conformance": {
+        "schema_blob": "e5c9073119c6b5ee0b99ba45a6fee61044a0caca",
+        "policy_blob": "55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0",
+        "result": "PASS",
+        "scope": "SCHEMA_IDENTITY_RELEASE_PIN_ONLY"
+      },
+      "ci_followup": {
+        "anchor_blob": "c8284e81584e58c7d55fb8054982ee12bf4ceea9",
+        "merge_commit": "4a1da534c59aa7131223a74911d757e7dfb7ed85",
+        "run_id": 46563091008,
+        "conclusion": "success",
+        "default_branch_readback": "CONFIRMED",
+        "admission_state": "NOT_VERIFIED"
       }
     }
   ],
