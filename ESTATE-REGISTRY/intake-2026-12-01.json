@@ -61,7 +61,15 @@
       "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
       "verification_state": "NOT_VERIFIED",
       "runtime_state": "NOT_VERIFIED",
-      "notes": "Issue #77 corrected; local PR #38 pending; replacement blob 525dd7d3d66c80541717b0688a8b69b3eb748d8c"
+      "notes": "Issue #77 corrected; local PR #38 pending; replacement blob 525dd7d3d66c80541717b0688a8b69b3eb748d8c",
+      "followup": {
+        "local_anchor_observation": "ANCHOR_DECLARED",
+        "anchor_blob": "525dd7d3d66c80541717b0688a8b69b3eb748d8c",
+        "merge_commit": "8c50c3ab613311209c2fab5062f0bc8c4cb8d40e",
+        "default_branch_readback": "CONFIRMED",
+        "admission_state": "PENDING_INDEPENDENT_VERIFICATION",
+        "pr": "https://github.com/Hybrismannen/formflode-com/pull/38"
+      }
     },
     {
       "repository": "Hybrismannen/Texts-n-Lyrics",
@@ -72,7 +80,14 @@
       "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
       "verification_state": "NOT_VERIFIED",
       "runtime_state": "NOT_VERIFIED",
-      "notes": "Literary archive; recommend governed provenance/reference role, subject to owner confirmation"
+      "notes": "Literary archive; recommend governed provenance/reference role, subject to owner confirmation",
+      "followup": {
+        "local_anchor_observation": "PROPOSED_ON_BRANCH",
+        "binding_state": "ANCHOR_DECLARED",
+        "verification_state": "NOT_VERIFIED",
+        "admission_state": "PENDING_APPLICABILITY_AND_INDEPENDENT_VERIFICATION",
+        "pr": "https://github.com/Hybrismannen/Texts-n-Lyrics/pull/2"
+      }
     },
     {
       "repository": "Motherpher/Beredskap",
@@ -83,7 +98,14 @@
       "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
       "verification_state": "NOT_VERIFIED",
       "runtime_state": "NOT_VERIFIED",
-      "notes": "FFC research/knowledge surface; recommend governed provenance/reference role, subject to owner confirmation"
+      "notes": "FFC research/knowledge surface; recommend governed provenance/reference role, subject to owner confirmation",
+      "followup": {
+        "local_anchor_observation": "PROPOSED_ON_BRANCH",
+        "binding_state": "ANCHOR_DECLARED",
+        "verification_state": "NOT_VERIFIED",
+        "admission_state": "PENDING_APPLICABILITY_AND_INDEPENDENT_VERIFICATION",
+        "pr": "https://github.com/Motherpher/Beredskap/pull/14"
+      }
     }
   ],
   "exclusions_preserved": [
@@ -96,5 +118,6 @@
     "ref": "1.0.0",
     "digest": "git-blob-sha1:55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0"
   },
-  "no_state_promotion": true
+  "no_state_promotion": true,
+  "followup_observation_date": "2026-12-01"
 }
