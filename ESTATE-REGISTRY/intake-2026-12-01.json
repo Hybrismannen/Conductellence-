@@ -1,0 +1,123 @@
+{
+  "schema": "cdx.estate-intake/v1",
+  "id": "CDX-ESTATE-INTAKE-2026-12-01",
+  "observed_at": "2026-12-01",
+  "authority_ref": "CDX-SYS-001",
+  "baseline": "ESTATE-REGISTRY/registry-v2.json",
+  "baseline_current_objects": 30,
+  "observed_current_objects": 37,
+  "status": "INTAKE_ONLY_PENDING_ADMISSION",
+  "records": [
+    {
+      "repository": "Hybrismannen/Opal-Sense-I",
+      "repository_id": "1443529278",
+      "local_anchor_observation": "ANCHOR_DECLARED",
+      "anchor_blob": "7e18d6839b5b7af9beacac84f7e8174ebc06fff6",
+      "applicability_review": "CANDIDATE",
+      "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
+      "verification_state": "NOT_VERIFIED",
+      "runtime_state": "NOT_VERIFIED",
+      "notes": "PR #74; editorial and publication surface"
+    },
+    {
+      "repository": "Motherpher/Ideburen",
+      "repository_id": "1456473281",
+      "local_anchor_observation": "ANCHOR_DECLARED",
+      "anchor_blob": "c77ebf0af368f68138ac15a431104cb089e4c14f",
+      "applicability_review": "CANDIDATE",
+      "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
+      "verification_state": "NOT_VERIFIED",
+      "runtime_state": "NOT_VERIFIED",
+      "notes": "PR #74; evidence infrastructure and Drive boundary"
+    },
+    {
+      "repository": "Hybrismannen/Gama",
+      "repository_id": "1478502770",
+      "local_anchor_observation": "ANCHOR_DECLARED",
+      "anchor_blob": "f7b1235d3d6e7a74499cf471d525f1a84c31348b",
+      "applicability_review": "CANDIDATE",
+      "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
+      "verification_state": "NOT_VERIFIED",
+      "runtime_state": "NOT_VERIFIED",
+      "notes": "Issue #80; simulation runtime; CI declaration absent"
+    },
+    {
+      "repository": "Hybrismannen/Barnskoj",
+      "repository_id": "1464609922",
+      "local_anchor_observation": "ANCHOR_DECLARED",
+      "anchor_blob": "683cfcbb153d796f18a72696f75370520f7bf961",
+      "applicability_review": "CANDIDATE",
+      "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
+      "verification_state": "NOT_VERIFIED",
+      "runtime_state": "NOT_VERIFIED",
+      "notes": "Static dataset current role; reassess on publication/automation"
+    },
+    {
+      "repository": "Hybrismannen/formflode-com",
+      "repository_id": "1462120006",
+      "local_anchor_observation": "SCHEMA_INVALID",
+      "anchor_blob": "9f40673c3bf3749ef4cb127ecf6256517d09dd30",
+      "applicability_review": "CANDIDATE",
+      "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
+      "verification_state": "NOT_VERIFIED",
+      "runtime_state": "NOT_VERIFIED",
+      "notes": "Issue #77 corrected; local PR #38 pending; replacement blob 525dd7d3d66c80541717b0688a8b69b3eb748d8c",
+      "followup": {
+        "local_anchor_observation": "ANCHOR_DECLARED",
+        "anchor_blob": "525dd7d3d66c80541717b0688a8b69b3eb748d8c",
+        "merge_commit": "8c50c3ab613311209c2fab5062f0bc8c4cb8d40e",
+        "default_branch_readback": "CONFIRMED",
+        "admission_state": "PENDING_INDEPENDENT_VERIFICATION",
+        "pr": "https://github.com/Hybrismannen/formflode-com/pull/38"
+      }
+    },
+    {
+      "repository": "Hybrismannen/Texts-n-Lyrics",
+      "repository_id": "1454541779",
+      "local_anchor_observation": "NOT_READABLE",
+      "anchor_blob": null,
+      "applicability_review": "APPLICABILITY_REVIEW",
+      "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
+      "verification_state": "NOT_VERIFIED",
+      "runtime_state": "NOT_VERIFIED",
+      "notes": "Literary archive; recommend governed provenance/reference role, subject to owner confirmation",
+      "followup": {
+        "local_anchor_observation": "PROPOSED_ON_BRANCH",
+        "binding_state": "ANCHOR_DECLARED",
+        "verification_state": "NOT_VERIFIED",
+        "admission_state": "PENDING_APPLICABILITY_AND_INDEPENDENT_VERIFICATION",
+        "pr": "https://github.com/Hybrismannen/Texts-n-Lyrics/pull/2"
+      }
+    },
+    {
+      "repository": "Motherpher/Beredskap",
+      "repository_id": "1465389270",
+      "local_anchor_observation": "NOT_READABLE",
+      "anchor_blob": null,
+      "applicability_review": "APPLICABILITY_REVIEW",
+      "admission_state": "NOT_ADMITTED_BY_THIS_RECORD",
+      "verification_state": "NOT_VERIFIED",
+      "runtime_state": "NOT_VERIFIED",
+      "notes": "FFC research/knowledge surface; recommend governed provenance/reference role, subject to owner confirmation",
+      "followup": {
+        "local_anchor_observation": "PROPOSED_ON_BRANCH",
+        "binding_state": "ANCHOR_DECLARED",
+        "verification_state": "NOT_VERIFIED",
+        "admission_state": "PENDING_APPLICABILITY_AND_INDEPENDENT_VERIFICATION",
+        "pr": "https://github.com/Motherpher/Beredskap/pull/14"
+      }
+    }
+  ],
+  "exclusions_preserved": [
+    "Hybrismannen/Barnombudet"
+  ],
+  "historical_aliases_preserved": [
+    "Hybrismannen/form-flode"
+  ],
+  "policy_pin": {
+    "ref": "1.0.0",
+    "digest": "git-blob-sha1:55dbcdac2f822b59a5a5f0f19eeadfa61d2c7ed0"
+  },
+  "no_state_promotion": true,
+  "followup_observation_date": "2026-12-01"
+}
